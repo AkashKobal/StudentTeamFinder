@@ -1,0 +1,9 @@
+
+
+#Ignore vscode AI rules
+.github\instructions\codacy.instructions.md
+
+
+/backend/node_modules
+
+/frontend/STF/node_modules
